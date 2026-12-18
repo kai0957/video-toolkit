@@ -29,6 +29,8 @@ Kai 的影片工具箱：整合開源影片相關 repo 的優點，只取需要�
 
 | Street View | 實景參考圖抓取 | 官方 API 免費額度內 | 未實跑，待 API Key 小測 |
 
+| Phantom/ConsisID | 人臉主體一致性 | Phantom 14B 需 A100；ConsisID 5B L4 可跑 | 未實跑，擇優 Phantom 先測 |
+
 ## 月檢
 每月第一個週三檢查來源 repo 更新：新功能是否補短板、授權是否變、舊配方還能不能跑。
 沒有實質變化不動。檢查紀錄寫在 sources/ 各頁的「月檢」段。
