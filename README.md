@@ -27,7 +27,7 @@ Kai 的影片工具箱：整合開源影片相關 repo 的優點，只取需要�
 | video-shotcraft | 電影感鏡頭 skill | 待查 | 未實跑，取鏡頭精華 |
 | SmartSub | 字幕配音後製 | 待查 | 未實跑 |
 
-| Street View | 實景參考圖抓取 | 官方 API 免費額度內 | 未實跑，待 API Key 小測 |
+| Street View | 實景參考圖抓取 | 官方 API 免費額度內 | 2026-12-18 實跑通過 |
 
 | Phantom/ConsisID | 人臉主體一致性 | Phantom 14B 需 A100；ConsisID 5B L4 可跑 | 未實跑，擇優 Phantom 先測 |
 
