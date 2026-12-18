@@ -7,6 +7,9 @@ description: 用 Google Colab 開源模型幫 Kai 生圖／生影片。當 Kai �
 
 Kai 丟圖片或一句想法，照這套走，不重新找 repo、不讓他自己組流程。
 
+## 先抓工具箱
+動手前先讀 `kai0957/video-toolkit` repo：README 看來源清單與驗證狀態，sources/ 看對應來源頁（優點、授權、硬體、坑），recipes/ 拿實跑驗證過的配方。工具箱有的不重新搜尋評估；沒有的新來源評估後補進 sources/（推 repo 前經 Kai 批准）。每月第一個週三月檢自動追來源更新。
+
 ## 模型分流（簡單記：圖用 MiniMax H3-Image，影片用 Wan 2.2）
 
 - **生圖預設 MiniMax H3-Image**：官方 ComfyUI 量化路線，三個 repo——主模型 `Comfy-Org/MiniMax-H3-Image`、文字編碼器 `Comfy-Org/MiniMax-H3`、框架 `Comfy-Org/ComfyUI`。不是越獄版。L4 跑 W4A8 主模型＋NVFP4 文字編碼器；已驗證 2048×2048、4 張成功（2026-12-16）。細節見 `references/models.md`。
