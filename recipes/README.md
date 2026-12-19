@@ -7,3 +7,4 @@
 - storyboard-workflow.md：一鏡一卡分鏡狀態機，核准才送 Colab 生成
 - editing-plan.md：剪輯計畫表與驗收（取 EditKin 攻略強項）
 - camera-prompt-method.md：分鏡運鏡提示詞與運作方式（替身預演、公式拆三動、複合運鏡分拍；本體不裝，數字待實跑驗證；含 motion-prompt 48 運鏡詞彙表）
+- shot-breakdown.md：拆既有影片成可復刻分鏡（時間碼燒錄、採樣分批、三級證據、佔位符、邊界幀、音訊表；取 video-shot-breakdown 精華，本體不裝，未實測）
