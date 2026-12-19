@@ -30,6 +30,10 @@ Kai 的影片工具箱：整合開源影片相關 repo 的優點，只取需要�
 | Street View | 實景參考圖抓取 | 官方 API 免費額度內 | 2026-12-18 實跑通過 |
 
 | Phantom/ConsisID | 人臉主體一致性 | Phantom 14B 需 A100；ConsisID 5B L4 可跑 | 未實跑，擇優 Phantom 先測 |
+| BreezyVoice | 台灣腔旁白／配音上游 | Apache-2.0 為貼文宣稱，商用前查 LICENSE 原文 | 安琪 2026-12-13 已測：唸得好、台味偏重；瀏覽器版未驗 |
+| Higgsfield MCP | 付費額度補充、Seedance/Kling 對照 | 業配文數字未驗證 | 未實跑，免費 2 次先驗一鏡 |
+| EditKin | 本地剪輯引擎、效果字典 | 免費閉源可商用（0.16+） | 未實跑，計畫表先行 |
+| Google Vids | 免費額度空鏡／氛圍試概念 | 條款與商用下載待查 | 未實跑，2027-01-31 前額度到期 |
 
 ## 問題處理原則
 遇到問題先找 GitHub 開源是否有解決的 repo，有就引用回本 repo（來源頁記 repo、星數、授權、實測結果），讓之後的操作更容易；沒有才自己 patch，patch 方法也寫回來。
