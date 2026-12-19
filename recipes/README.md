@@ -6,3 +6,4 @@
 - kai-video-requirements.md：Kai 影片三軸（細膩度／細節／連貫性）與逐格驗收清單
 - storyboard-workflow.md：一鏡一卡分鏡狀態機，核准才送 Colab 生成
 - editing-plan.md：剪輯計畫表與驗收（取 EditKin 攻略強項）
+- camera-prompt-method.md：分鏡運鏡提示詞與運作方式（替身預演、公式拆三動、複合運鏡分拍；本體不裝，數字待實跑驗證；含 motion-prompt 48 運鏡詞彙表）
