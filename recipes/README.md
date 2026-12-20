@@ -9,3 +9,4 @@
 - camera-prompt-method.md：分鏡運鏡提示詞與運作方式（替身預演、公式拆三動、複合運鏡分拍；本體不裝，數字待實跑驗證；含 motion-prompt 48 運鏡詞彙表）
 - shot-breakdown.md：拆既有影片成可復刻分鏡（時間碼燒錄、採樣分批、三級證據、佔位符、邊界幀、音訊表；取 video-shot-breakdown 精華，本體不裝，未實測）
 - longform-storyboard-spec.md：長分鏡規格書寫法（鎖定分節、破壞繼承台帳、焦段數字、禁止清單分類；他人範例只取方法未授權不抄文案，未實測）
+- knowledge-short-video.md：知識短片（HyperFrames HTML 合成決策門檻＋WhisperX 逐字時間軸；本體不裝，未實跑）

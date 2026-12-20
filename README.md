@@ -15,7 +15,11 @@ Kai 的影片工具箱：整合開源影片相關 repo 的優點，只取需要�
 | Wan 2.2 TI2V-5B | 無聲圖生影片主力 | Apache 2.0 | 2026-12-17 Colab 六段實跑 |
 | LTX-2.5 | 同步聲音影片 | 年營收 <US$10M 免費 | 未實跑 |
 | MiniMax H3 / H3-Image | 生圖、首尾幀立體聲 | 地區限制（排除美歐英韓） | 生圖 2026-12-16 驗證 |
-| HyperFrames | 網頁動畫合成 MP4 | 待查 | 未實跑，安全區概念已取 |
+| HyperFrames | 網頁動畫合成 MP4 | Apache-2.0 | 未實跑，安全區＋知識短片門檻已取，本體不裝 |
+| WhisperX | 轉錄＋逐字時間戳 | BSD-2-Clause（模型另查） | 未實跑，精華已收知識短片配方，本體不裝 |
+| Kokoro | 輕量 TTS 草稿／批次旁白備援 | Apache-2.0 | 未實跑，不取代 BreezyVoice，本體不裝 |
+| Open Artifacts | 逐格批註／備選剪法審片迴圈 | Apache-2.0 | 未實跑，精華已收剪輯計畫，本體不裝 |
+| Popost | 參考複刻專案模型／圖文輪播 | Apache-2.0 加附加條款（SaaS／販售需商業授權） | 未實跑，精華已收知識短片配方，本體不裝 |
 
 | InfiniteTalk | 無限長對嘴影片 | 待查 | 未實跑，對嘴備援主力候選 |
 | LatentSync | 對嘴同步 | 待查 | 未實跑 |
@@ -33,6 +37,7 @@ Kai 的影片工具箱：整合開源影片相關 repo 的優點，只取需要�
 | BreezyVoice | 台灣腔旁白／配音上游 | Apache-2.0 為貼文宣稱，商用前查 LICENSE 原文 | 安琪 2026-12-13 已測：唸得好、台味偏重；瀏覽器版未驗 |
 | Higgsfield MCP | 付費額度補充、Seedance/Kling 對照 | 業配文數字未驗證 | 未實跑，免費 2 次先驗一鏡 |
 | EditKin | 本地剪輯引擎、效果字典 | 免費閉源可商用（0.16+） | 未實跑，計畫表先行 |
+| Concat | 開源本地剪輯引擎、MCP 原生 | AGPL-3.0（低營收另有 Free Licence） | 未實跑，引擎候選與 EditKin 二選一實測 |
 | Motion Prompt | 運鏡詞彙表 48 個 | MIT | 未實跑，詞彙已收配方 |
 | video-shot-breakdown | 拆既有影片成可復刻分鏡 | MIT | 未實跑，六條精華已收配方，本體不裝 |
 | Google Vids | 免費額度空鏡／氛圍試概念 | 條款與商用下載待查 | 未實跑，2027-01-31 前額度到期 |
