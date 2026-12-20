@@ -112,3 +112,10 @@
 | Montage 蒙太奇 | 短鏡壓時間 | montage 7 short shots one month practice | 成長壓縮 |
 
 捨棄：其餘 192 個非運鏡包（artstyle/diagram/lp/photo/ui/motion 圖形動效）、畫廊本體與 skill 本體不裝、範例秒數不當標準。來源 https://github.com/showheyohtaki/motion-prompt MIT（Copyright Shohei Ohtaki）。
+
+## 五、2026-12-20 比對補強（運鏡 9 招對照）
+- Truck 橫移獨立詞條：鏡頭橫向平移、主體可不跟著同速走，前景產生視差。寫法：truck left/right, foreground parallax, subject not locked to camera speed。與 Tracking（並排同速跟主體）不是同一件事。
+- 起訖構圖必寫：運鏡寫「從什麼景別/距離，到什麼景別/距離」加秒數與主體保持方式，沒有終點容易亂漂。例：slow dolly in from medium shot to close-up over 4s。
+- 一線簡版（臨時貼給 Gemini 用）：Camera: slow dolly in from medium shot to close-up over 4s, real camera movement not zoom, subject stays centered, natural background parallax, subtle handheld breathing, no face distortion。
+- Handheld 劑量：subtle handheld breathing, stable framing, no jitter。呼吸般輕微漂移，不是左右抖，抖是廉價 AI 晃動感。
+- 失敗模式先防：Orbit 太快臉漂背景融化；Pan/Tilt 主體跟著滑走；Dolly in 太近臉透視變形、皮膚細節過量；只寫名稱沒秒數距離，模型常把 dolly 做成 zoom。

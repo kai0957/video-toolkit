@@ -29,7 +29,20 @@
 - 版本保留至少一週，留版號不覆蓋舊版。
 - 交件逐格檢查：人物進出場、髮色、因果、環境過程、蓄力、臉像不像。
 
+## 判斷兩把尺（2026-12-19 Kai 教）
+- 分鏡看運鏡，文案看連貫性。看他人範例先用這兩把尺自己量、先講自己的判斷，不要等 Kai 一句句點才補，更不要複讀他的話。
+- 規則要在：鎖定、禁止清單、逐格驗收先立好；規則在，幾鏡都沒差，鏡數服務故事，重點只在故事連貫。不貪多、也不用鏡數少當藉口偷懶。
+- 動作堆疊：移動、閃避、施法同時疊，不是一個動作做完才下一個；堆疊靠連續性（路線單向、破壞繼承、道具同手、陣營色分邊）才不糊。
+
 ## Kai 要求三軸
 - 細膩度：手感、飄逸、按壓、質料，摸得到看得出。
 - 細節：魔鬼藏在細節裡，小細節對整體就不會差。
 - 連貫性：因果連動、進出場有過程、髮色風向一致、動作一氣呵成不斷。
+
+## 真人感劑量（2026-12-20 Kai 餵食比對補強）
+- 目標：真人感強、不醜化、不一看 AI 假。只寫毛孔雀斑會過量變髒變粗糙，必須劑量控制：近看有紋理、正常距離仍乾淨好看。
+- 近景常駐組：Photorealistic real human skin, clean and healthy, subtle visible pores and fine peach fuzz only in close-up, natural skin-tone variation, slight natural shine, detailed lips and flyaway hairs, very slight natural facial asymmetry, attractive but unretouched, no plastic smoothing, no beauty filter, no airbrushed skin. Preserve the person's original facial features and marks; do not add freckles, moles or scars that are not in the reference.
+- 雀斑、痣、疤：本人原本有或角色設定明確才寫，無條件加等於換臉。
+- 景別連動：毛孔、絨毛、唇紋只寫近景特寫；中景只寫膚色變化與自然光澤；全景不寫皮膚細節，避免噪點。
+- 分兩模式不混寫：生活真人感（手機隨手拍、自然光、輕微噪點、構圖不完美，社群日常品牌）；電影真人感（實拍電影光影、皮膚紋理、髮絲布料物理，不套手機自拍語言，劍客魔法英雄鏡）。
+- 真人寫實模式負面詞慎用 bad skin、asymmetrical eyes：前者易被理解成修光滑，後者擋掉自然輕微不對稱。
