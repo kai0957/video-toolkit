@@ -10,3 +10,4 @@
 - shot-breakdown.md：拆既有影片成可復刻分鏡（時間碼燒錄、採樣分批、三級證據、佔位符、邊界幀、音訊表；取 video-shot-breakdown 精華，本體不裝，未實測）
 - longform-storyboard-spec.md：長分鏡規格書寫法（鎖定分節、破壞繼承台帳、焦段數字、禁止清單分類；他人範例只取方法未授權不抄文案，未實測）
 - knowledge-short-video.md：知識短片（HyperFrames HTML 合成決策門檻＋WhisperX 逐字時間軸；本體不裝，未實跑）
+- cinematic-prompt-templates-50.md：電影感提示詞模板 50 組分類索引（回憶轉場／變齡一致／動作運鏡／漫畫衝擊幀／情緒反轉）＋01–08 主模板填空；Kai 2026-12-21 餵食收錄，未實跑，來源授權未明、商用前改寫
