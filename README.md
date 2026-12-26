@@ -21,20 +21,20 @@ Kai 的影片工具箱：整合開源影片相關 repo 的優點，只取需要�
 | Open Artifacts | 逐格批註／備選剪法審片迴圈 | Apache-2.0 | 未實跑，精華已收剪輯計畫，本體不裝 |
 | Popost | 參考複刻專案模型／圖文輪播 | Apache-2.0 加附加條款（SaaS／販售需商業授權） | 未實跑，精華已收知識短片配方，本體不裝 |
 
-| InfiniteTalk | 無限長對嘴影片 | 待查 | 未實跑，對嘴備援主力候選 |
-| LatentSync | 對嘴同步 | 待查 | 未實跑 |
-| Wav2Lip | 輕量對嘴備援 | 待查 | 未實跑 |
-| CogVideoX | 文生/圖生影片第二主力 | 待查 | 未實跑 |
-| HunyuanVideo | 大型影片框架 | 待查 | 未實跑 |
-| ViMax | Agentic 分鏡流程 | 待查 | 未實跑，取流程精華 |
-| OpenMontage | AI 剪輯後製 | 待查 | 未實跑 |
-| video-shotcraft | 電影感鏡頭 skill | 待查 | 未實跑，取鏡頭精華 |
-| SmartSub | 字幕配音後製 | 待查 | 未實跑 |
+| InfiniteTalk | 無限長對嘴影片 | Apache-2.0 | 未實跑，對嘴備援主力候選 |
+| LatentSync | 對嘴同步 | Apache-2.0 | 未實跑 |
+| Wav2Lip | 輕量對嘴備援 | 無授權檔，商用禁用 | 未實跑 |
+| CogVideoX | 文生/圖生影片第二主力 | Apache-2.0 | 未實跑 |
+| HunyuanVideo | 大型影片框架 | NOASSERTION，條款待細查 | 未實跑 |
+| ViMax | Agentic 分鏡流程 | MIT | 未實跑，1.5.0 Adaptive Mode 觀察中（2026-12-26 週檢） |
+| OpenMontage | AI 剪輯後製 | AGPL-3.0，只寫配方不抄碼 | 未實跑 |
+| video-shotcraft | 電影感鏡頭 skill | Apache-2.0 | 未實跑，取鏡頭精華 |
+| SmartSub | 字幕配音後製 | MIT | 未實跑 |
 
 | Street View | 實景參考圖抓取 | 官方 API 免費額度內 | 2026-12-18 實跑通過 |
 
-| Phantom/ConsisID | 人臉主體一致性 | Phantom 14B 需 A100；ConsisID 5B L4 可跑 | 未實跑，擇優 Phantom 先測 |
-| BreezyVoice | 台灣腔旁白／配音上游 | Apache-2.0 為貼文宣稱，商用前查 LICENSE 原文 | 安琪 2026-12-13 已測：唸得好、台味偏重；瀏覽器版未驗 |
+| Phantom/ConsisID | 人臉主體一致性 | Phantom 授權待查；ConsisID 備援 | Phantom s2v-1.3B 2026-12-18 Colab L4 實跑鎖臉成功 |
+| BreezyVoice | 台灣腔旁白／配音上游 | 上游 Apache-2.0 已查證，瀏覽器 fork 商用前查原文 | 安琪 2026-12-13 已測：唸得好、台味偏重；瀏覽器版未驗 |
 | Higgsfield MCP | 付費額度補充、Seedance/Kling 對照 | 業配文數字未驗證 | 未實跑，免費 2 次先驗一鏡 |
 | EditKin | 本地剪輯引擎、效果字典 | 免費閉源可商用（0.16+） | 未實跑，計畫表先行 |
 | Concat | 開源本地剪輯引擎、MCP 原生 | AGPL-3.0（低營收另有 Free Licence） | 未實跑，引擎候選與 EditKin 二選一實測 |
@@ -50,3 +50,6 @@ Kai 的影片工具箱：整合開源影片相關 repo 的優點，只取需要�
 ## 週檢（拾予專職，2026-12-19 Kai 定）
 每週六 07:30（拾予重置後、Kai 醒來時）檢查引用 repo 是否有更新版，有就擇優補強取精華，再推上自家 repo 並讀回驗證；沒變動安靜。安琪取消定期更新，避免重複掃描與限流；遇到 429 立刻停下回報 Kai，不重試不繞道。
 檢查紀錄寫在 sources/ 各頁的檢查段。
+
+## 週檢紀錄
+- 2026-12-26：查 sources 清單與核心／週邊配方引用 repo。有更新取精華：ViMax 1.5.0、Concat 繁中字幕切分、SmartSub 本地翻譯、WhisperX pyannote 可選、ComfyUI RAVU 放大候選、open-artifacts CJK 混排；授權查清 CogVideo/InfiniteTalk/LatentSync/ViMax/SmartSub/video-shotcraft/BreezyVoice 上游，OpenMontage 為 AGPL-3.0、Wav2Lip 無授權檔、HunyuanVideo NOASSERTION。無新 commit：Wan2.2、LTX-2、Kokoro、motion-prompt、Phantom、ConsisID、SkyReels、Jellyfish、streetview 工具、AI-drama-pound 等；週邊引用僅 docs／3D 觀察更新，無取用。細節見 sources 各頁週檢段。
