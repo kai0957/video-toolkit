@@ -11,3 +11,4 @@
 - longform-storyboard-spec.md：長分鏡規格書寫法（鎖定分節、破壞繼承台帳、焦段數字、禁止清單分類；他人範例只取方法未授權不抄文案，未實測）
 - knowledge-short-video.md：知識短片（HyperFrames HTML 合成決策門檻＋WhisperX 逐字時間軸；本體不裝，未實跑）
 - cinematic-prompt-templates-50.md：電影感提示詞模板 50 組分類索引（回憶轉場／變齡一致／動作運鏡／漫畫衝擊幀／情緒反轉）＋01–08 主模板填空；Kai 2026-12-21 餵食收錄，未實跑，來源授權未明、商用前改寫
+- taiji-vids-tension-prompt.md：太極水墨張力拆解與 Vids 提示詞（景別落差／慢快慢／效果因果／環境證明；2026-12-20 收錄，未實跑）

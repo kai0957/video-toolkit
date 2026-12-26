@@ -6,4 +6,4 @@
 - AnyID（Wan-5B 底，720p）：多參考圖身份保存，論文指標最高，開源權重待查
 - HunyuanVideo-Avatar：音訊驅動真人動畫，2239 stars，偏對嘴型/說話
 - 實務排序：先小測 Phantom（一致性最對症），ConsisID 備援；剪接迴避+720p 為低成本方案
-- 驗證：未實跑
+- 驗證：2026-12-18 已實跑 Phantom s2v-1.3B（非 14B，Colab L4 22GB 可跑）：832×480、81 幀、50 步約 22 分鐘，兩張參考圖（臉部特寫+全身）鎖臉成功，乾淨臉/眼鏡在頭上/辮子襯衫綠裙三格一致沒變形；產出 `phantom-seg2.mp4`（Drive MyDrive/qinmei-out/）。注意：flash_attn 需排除、改 SDPA patch；逐 cell 執行不要 Run-all

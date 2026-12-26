@@ -20,7 +20,7 @@
 - 首次下載約 500MB，手機流量與儲存要先講
 - iPhone WebGPU 支援未驗證（Safari WebGPU 支援度有限，可能跑不動或降速）
 - 聲音只有男女各一合成聲，角色多時分不出人；情緒表現未驗證
-- 授權：Apache-2.0 為貼文宣稱，商用前查 repo LICENSE 原文
+- 授權：上游 mtkresearch/BreezyVoice 為 Apache-2.0（2026-12-26 週檢 GitHub 查證，上游最後推送 2025-06-21 無新版）；gnehs 瀏覽器量化版為 fork，商用前查該 fork 授權原文
 
 ## 下一步實測法（Kai 裝置）
 1. Kai 手機/電腦開示範頁（先確認 500MB 下載意願，建議 Wi-Fi）

@@ -10,6 +10,7 @@
 - 審片批註綁格不綁感覺：每條意見寫 timecode＋截圖格＋改什麼（字幕溢出／切點／音量／畫面重點），回送照單局部修，不整支重剪；對應我們「需重做寫明哪裡改」延伸到成片段。
 - 備選剪法（alternate cut）只在節奏有爭議時做兩版同長度對照（開場鉤子／結尾收法），Kai 挑一版，落選版留一週同版本規則；不為多版本而多版本燒額度。
 - 場景秒數表與字幕／聲音同表管理（scene timing），改一場秒數連動字幕與旁白時間軸，不各改各的；知識短片照 knowledge-short-video.md 串法。
+- 2026-12-26 週檢：open-artifacts 12-25 做 CJK 與拉丁混排字體／間距精修；取精華進字幕驗收——繁中混英文數字時查字距與字體優先序，不只查對齊。本體不裝。
 
 ## 改動影響範圍與驗證閘門（2026-12-20 X @SolhawkGo pstack 清單比對補強）
 來源 cursor/plugins pstack（poteto-mode／blast-radius／create-verification-skill／no-prose 等 8 技能）本體不裝，只取方法；其餘規劃／重述需求／多 agent／個人化技能與 grill-me、muse-self-guide、子代理接力、記憶規則重複捨。

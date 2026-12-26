@@ -4,7 +4,8 @@
 
 ## 生圖：MiniMax H3-Image（官方 ComfyUI 量化路線）
 
-- 主模型 `Comfy-Org/MiniMax-H3-Image`、文字編碼器 `Comfy-Org/MiniMax-H3`、框架 `Comfy-Org/ComfyUI`。
+- 主模型 `Comfy-Org/MiniMax-H3-Image`、文字編碼器 `Comfy-Org/MiniMax-H3`、框架 `Comfy-Org/ComfyUI`（GPL-3.0，2026-12-26 週檢查證；只跑工具不抄碼進自家 repo）。
+- 2026-12-26 週檢：ComfyUI 12-25 新增 RAVU 為標準放大方法之一（commit 標題查證，效果未實跑）；草稿放大候選，實測前不當標準。
 - L4 24GB 已驗證（2026-12-16）：W4A8 主模型＋NVFP4 文字編碼器，2048×2048 單張與 Batch4 成功，zip 約 20MB；runtime 已刪，當時餘額 198.45 單位（舊快照，非現況）。
 - A100 可用更高精度量化，檔案更大，下載前確認值得。
 
